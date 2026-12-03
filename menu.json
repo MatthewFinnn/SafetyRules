@@ -1,0 +1,20 @@
+{
+  "markers": [
+    {
+      "markerName": "SocketMarker",
+      "headerTitle": "⚡ ОПАСНО! Электричество",
+      "menuItems": [
+        { "id": "quiz", "title": "🧠 Викторина" },
+        { "id": "find_error", "title": "🔍 Найди ошибку" }
+      ]
+    },
+    {
+      "markerName": "NewYearTreeMarker",
+      "headerTitle": "🎄 НОВЫЙ ГОД БЕЗ ПОЖАРА",
+      "menuItems": [
+        { "id": "quiz_tree", "title": "🧠 Викторина" },
+        { "id": "help_wolf", "title": "🚑 Помоги Волку" }
+      ]
+    }
+  ]
+}

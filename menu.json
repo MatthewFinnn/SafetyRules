@@ -4,8 +4,8 @@
       "markerName": "SocketMarker",
       "headerTitle": "⚡ ОПАСНО! Электричество",
       "menuItems": [
-        { "id": "quiz", "title": "🧠 Викторина" },
-        { "id": "find_error", "title": "🔍 Найди ошибку" }
+        { "id": "quiz", "title": "Проверить себя", "iconName": "Icon_Star" },
+        { "id": "find_error", "title": "Найти ошибку", "iconName": "Icon_Search" }
       ]
     },
     {

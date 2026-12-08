@@ -4,16 +4,69 @@
       "markerName": "SocketMarker",
       "headerTitle": "⚡ ОПАСНО! Электричество",
       "menuItems": [
-        { "id": "quiz", "title": "Проверить себя", "iconName": "Icon_Star" },
-        { "id": "find_error", "title": "Найти ошибку", "iconName": "Icon_Search" }
+        {
+          "id": "quiz_socket",
+          "title": "Проверить себя",
+          "iconName": "Icon_Star",
+          "actionType": "Quiz",
+          "quizQuestions": [
+            {
+              "questionText": "Можно ли трогать розетку мокрыми руками?",
+              "answers": ["Да, если вытереть руки насухо", "Нет, это может ударить током"],
+              "correctAnswerIndex": 1,
+              "successMessage": "Верно! Вода отлично проводит ток.",
+              "failMessage": "Ошибка! Мокрые руки + розетка = удар током."
+            },
+            {
+              "questionText": "Что нужно сделать, если из розетки пошел дым?",
+              "answers": ["Обесточить квартиру в щитке и вызвать 101", "Залить розетку водой"],
+              "correctAnswerIndex": 0,
+              "successMessage": "Правильно! Воду использовать нельзя, это опасно.",
+              "failMessage": "Неверно! Вода проводит ток, это смертельно опасно."
+            }
+          ]
+        },
+        {
+          "id": "help_socket",
+          "title": "Помоги Зайцу",
+          "iconName": "Icon_Help",
+          "actionType": "DragAndDrop",
+          "dragTasks": [
+            {
+              "taskText": "Заяц тянется к розетке! Перетащи безопасный предмет на розетку.",
+              "correctItemTag": "Item_Plug",
+              "wrongItemTag": "Item_Pin"
+            }
+          ]
+        }
       ]
     },
     {
       "markerName": "NewYearTreeMarker",
       "headerTitle": "🎄 НОВЫЙ ГОД БЕЗ ПОЖАРА",
       "menuItems": [
-        { "id": "quiz_tree", "title": "🧠 Викторина" },
-        { "id": "help_wolf", "title": "🚑 Помоги Волку" }
+        {
+          "id": "quiz_tree",
+          "title": "🧠 Викторина",
+          "iconName": "Icon_Brain",
+          "actionType": "Quiz",
+          "quizQuestions": [
+            {
+              "questionText": "Кто должен запускать петарды и фейерверки?",
+              "answers": ["Только взрослые", "Дети под присмотром родителей"],
+              "correctAnswerIndex": 0,
+              "successMessage": "Правильно! Пиротехника — не игрушка для детей.",
+              "failMessage": "Неверно! Даже под присмотром детям нельзя доверять запуск."
+            },
+            {
+              "questionText": "Куда нужно класть потухший бенгальский огонь?",
+              "answers": ["В мусорное ведро", "В стакан с водой"],
+              "correctAnswerIndex": 1,
+              "successMessage": "Верно! В мусорке он может вспыхнуть.",
+              "failMessage": "Ошибка! Потухший бенгальский огонь еще очень горячий."
+            }
+          ]
+        }
       ]
     }
   ]

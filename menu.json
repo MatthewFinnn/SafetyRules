@@ -29,7 +29,7 @@
         {
           "id": "help_socket",
           "title": "Помоги Зайцу",
-          "iconName": "Icon_Help",
+          "iconName": "Icon_Search",
           "actionType": "DragAndDrop",
           "dragTasks": [
             {

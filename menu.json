@@ -25,19 +25,6 @@
               "failMessage": "Неверно! Вода проводит ток, это смертельно опасно."
             }
           ]
-        },
-        {
-          "id": "help_socket",
-          "title": "Помоги Зайцу",
-          "iconName": "Icon_Search",
-          "actionType": "DragAndDrop",
-          "dragTasks": [
-            {
-              "taskText": "Заяц тянется к розетке! Перетащи безопасный предмет на розетку.",
-              "correctItemTag": "Item_Plug",
-              "wrongItemTag": "Item_Pin"
-            }
-          ]
         }
       ]
     },
